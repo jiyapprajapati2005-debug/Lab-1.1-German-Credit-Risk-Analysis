@@ -4,9 +4,13 @@ Analyzed the German Credit Dataset using Python and Machine Learning. Applied Lo
 Objctives:
 
 Analyze customer credit data.
+
 Perform Exploratory Data Analysis (EDA).
+
 Identify important factors related to credit risk.
+
 Apply classification and regression algorithms.
+
 Compare model performance using evaluation metrics.
 
 Dataset Description
